@@ -1,12 +1,11 @@
 """
 Módulo: calcular_descuento
+
 Descripción:
     Este programa permite calcular el precio final de un producto después
     de aplicarle un descuento. El usuario ingresa el precio y el porcentaje,
     y el sistema realiza el cálculo de forma clara y amigable.
 
-Autor: [Tu nombre]
-Fecha: 2025
 """
 
 
